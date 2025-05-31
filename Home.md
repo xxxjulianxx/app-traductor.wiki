@@ -1,4 +1,4 @@
- 1. Problema desde la mirada del desarrollo de software
+1. Problema desde la mirada del desarrollo de software
 Problema:
 Muchos usuarios que intentan aprender un nuevo idioma abandonan el proceso debido a la falta de motivación y constancia. Los métodos tradicionales no fomentan la continuidad ni generan recompensas inmediatas, lo que disminuye el compromiso.
 
